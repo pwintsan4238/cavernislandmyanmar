@@ -146,7 +146,7 @@ window.addEventListener("pointerup", () => { drag = null; track.classList.remove
 
 /* ---------------- lightbox ---------------- */
 const lb = $("#lightbox"), lbImg = $("#lbImg");
-const gal = $$("#masonry a");
+const gal = $$("#masonry a, .journal a[data-lb]");
 let gi = 0;
 const showLB = i => { gi = (i + gal.length) % gal.length; lbImg.src = gal[gi].href; lbImg.alt = $("img", gal[gi]).alt; lb.hidden = false; document.body.style.overflow = "hidden"; };
 function closeLB(){ lb.hidden = true; document.body.style.overflow = ""; }
